@@ -1,0 +1,33 @@
+# PiForge
+
+> PiForge (Pty) Ltd is a South African software engineering and consulting company. Founder-led, working globally. We design, build, modernise, and operate reliable, maintainable software, with a focus on sound engineering fundamentals over fashionable tooling.
+
+Registered company number 2024/356986/07. Website: https://piforge.dev. The site is a single page; the links below point to its sections.
+
+## Services
+
+- [Software Development](https://piforge.dev/#services): Prototypes, MVPs, and production-grade systems built for maintainability, reliability, and long-term value.
+- [Architecture & Systems Engineering](https://piforge.dev/#services): Designing, modernising, and untangling architectures, including distributed services, API integrations, legacy systems, and performance bottlenecks.
+- [Cloud, DevOps & Infrastructure](https://piforge.dev/#services): Cloud architecture, automation, deployment pipelines, containers, observability, and operational reliability without unnecessary complexity.
+- [Technical Leadership & Consulting](https://piforge.dev/#services): Hands-on technical leadership, architectural reviews, engineering process improvement, and fractional CTO support.
+- [AI-Assisted Engineering & Code Modernisation](https://piforge.dev/#services): Helping teams adopt responsible AI workflows, evaluate generated code, and strengthen architecture, testing, security, and maintainability.
+- [Prototypes, PoCs & MVPs](https://piforge.dev/#services): Validating technical feasibility with sensible scope and a practical path from proof of concept to production.
+
+## How we work
+
+- [Our approach](https://piforge.dev/#approach): Fundamentals first. Pragmatic over fashionable. Hands-on by design. Accountable for the outcome, whether code is written by a developer or generated with AI.
+
+## Experience
+
+- [Selected clients](https://piforge.dev/#clients): LifeQ (health technology), Cynk / NetNineNine / Evotel, Alumonium (software and technology), Xago (financial technology).
+
+## About
+
+- [About PiForge](https://piforge.dev/#about): Founder-led practice spanning software development, system architecture, cloud operations, and technical leadership.
+- [Founder on LinkedIn](https://www.linkedin.com/in/wynand-pieters/): Wynand Pieters.
+- [GitHub](https://github.com/PiForgeZA): Open source and in-house projects.
+
+## Contact
+
+- [Email](mailto:info@piforge.dev): info@piforge.dev
+- [Contact section](https://piforge.dev/#contact): Email and WhatsApp options.
