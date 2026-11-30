@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://piforge.dev/sitemap.xml
